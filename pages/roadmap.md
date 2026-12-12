@@ -15,8 +15,7 @@
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/roadmap.png" alt="Descrição da imagem">
 </div>
 
-- **Formato:** ZIP (Documentação Markdown) 
-- **Extensão:** mais de 20 arquivos e boilerplates 
+- **Formato:** EPUB
 - **Linguagens:** JavaScript e Python
 - **Fundamentos:** HTML, CSS, Git e GitHub
 - **Projetos:** SPA, APIs, automação, web scraping e análise de dados
